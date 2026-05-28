@@ -22,6 +22,9 @@ export default function Home() {
         <Link href="/lightSensor" className="ml-20 bg-gray-200 p-4 rounded text-black">
           lightSensorへ
         </Link>
+        <Link href="/sensor" className="ml-20 bg-gray-200 p-4 rounded text-black">
+          sensorへ
+        </Link>
       </div>
     </main>
   );
